@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code workspaces (eval runs locales)
+*-workspace/
+evals/iterations/
+feedback.json
+
+# Proyectos de prueba (videos pesados)
+test_projects/
+*.MP4
+*.mov
+*.mp4
+*.wav
+*.mp3
+*.aif
+
+# Frames de prueba exportados
+test_frame_*.png
+*.dpx
+*.exr
+
+# Resolve project files (no commitearlos al repo)
+*.drp
+*.dra
+
+# Logs y outputs temporales
+*.log
+*.tmp
+proyecto.md
+transcript_locutor.*
+phase1_analysis.json
+keep_ranges.json
+segments.json
+v2_sub_ranges_expanded.json
+cut_log.json
